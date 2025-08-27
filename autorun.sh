@@ -1,0 +1,4 @@
+for i in '000_a_magicman_2view' '000_b_magicman_2view' '001_a_magicman_2view' '001_b_magicman_2view' '002_a_magicman_2view' '003_a_magicman_2view' '003_b_magicman_2view' '004_a_magicman_2view' '004_b_magicman_2view' '005_a_magicman_2view' '006_a_magicman_2view' '007_a_magicman_2view' '007_b_magicman_2view' '008_a_magicman_2view' ;do
+    python solver.py --profile ./profiles/zju/zju_3m.yaml --dataset instant_avatar_wild --seq ${i} --no_eval
+    python solver.py --profile ./profiles/zju/zju_3m.yaml --dataset instant_avatar_wild --seq ${i} --eval_only --log_dir ./logs/debug/seq\=${i}_prof\=zju_3m_data\=instant_avatar_wild
+done
